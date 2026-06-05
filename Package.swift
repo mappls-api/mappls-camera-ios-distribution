@@ -1,4 +1,4 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.5
 import PackageDescription
 
 let package = Package(
@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapplsCamera",
-            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-camera/MapplsCamera.xcframework-1.0.0.zip",
-            checksum: "fb4655e17c8a4a2644fd0d164a740dd7a93e409a3ebc40fd2697dc6fcc6e4436"
+            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-camera/MapplsCamera.xcframework-1.0.1.zip",
+            checksum: "1aa1a88f6fc1967af750fd0e157673376e519c6c48d287e075ef141f23e50d76"
         )
     ]
 )
