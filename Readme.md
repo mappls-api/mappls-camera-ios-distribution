@@ -51,7 +51,7 @@ https://github.com/mappls-api/mappls-camera-ios-distribution.git
 
 ### [MapplsAPICore](#MapplsAPICore)
 
-It is required to set Mappls keys to use any Mappls SDK. Please refer the documentation [here](https://github.com/mappls-api/mappls-ios-sdk/blob/main/docs/v2.0.1/MapplsAPICore.md)
+It is required to set Mappls authentication information to use any Mappls SDK. Please refer the documentation [here](https://github.com/mappls-api/mappls-ios-sdk/blob/main/docs/v2.0.1/MapplsAPICore.md)
 
 
 ## [Configuration & Permissions](#Configuration-&-Permissions)
@@ -288,7 +288,7 @@ func mapplsCamera(_ controller: MapplsCameraViewController, didFailWithError err
 - **API Configuration Guide:** [API_CONFIGURATION.md](./API_CONFIGURATION.md)
 - **Dependencies Information:** [DEPENDENCIES.md](./DEPENDENCIES.md)
 - **Integration Guide:** [INTEGRATION_GUIDE.md](./INTEGRATION_GUIDE.md)
-- **Mappls API Console:** [https://apis.mappls.com/console/](https://apis.mappls.com/console/)
+- **Mappls API Console:** [https://auth.mappls.com/console/](https://auth.mappls.com/console/)
 
 <br><br>
 
