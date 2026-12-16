@@ -16,7 +16,7 @@ It also provides a QR scanner mode and an in-app gallery of the media it capture
 | Mappls packages | `MapplsAPICore` 2.1.6, `MapplsAPIKit` 3.0.10, `MapplsMap` 7.0.1 (from `Package.resolved`) |
 | Apple frameworks | AVFoundation, Photos, ImageIO, CoreLocation, CoreImage, Vision, CallKit |
 | Deployment target | Framework target: iOS 13.0. Sample app and project settings: 15.6 and 26.1. |
-| Version | 1.0.2. `MARKETING_VERSION` and `MapplsMetadataWriter.sdkVersion` must match; the release build checks this |
+| Version | 1.0.3. `MARKETING_VERSION` and `MapplsMetadataWriter.sdkVersion` must match; the release build checks this |
 
 The host app must configure Mappls credentials through `MapplsAPICore`. The SDK has no initialisation call of its own.
 
